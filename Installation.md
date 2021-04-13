@@ -1,8 +1,8 @@
-# Getting Started
+## Getting Started
 
 Heres's show to  get started. for alteranation methods go [here](https://www.techrepublic.com/article/how-to-install-github-desktop/)
 
-# Contribute
+## Contribute
 
 For contributions see the [contribution](https://github.com/firstcontributions/first-contributions) or [here](https://github.com/fasthill/gitfth/pulls?q=is%3Apr+is%3Aclosed)
 
